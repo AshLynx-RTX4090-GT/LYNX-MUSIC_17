@@ -216,7 +216,7 @@ curl -X GET http://localhost:5000/api/music/metadata
 | Backend Routes | 6 core endpoints (+ health) |
 | Smart Contract Tooling | Hardhat + Ethers.js |
 | Analytics UI | Chart.js-based dashboard |
-| Code Owner | LegendarySumit |
+| Code Owner | AshLynx-RTX4090-GT |
 
 ---
 
