@@ -252,7 +252,6 @@ MIT
 
 - GitHub: [@AshLynx-RTX4090-GT](https://github.com/AshLynx-RTX4090-GT)
 - Project: [LYNX-MUSIC-OWNERSHIP_17](https://github.com/AshLynx-RTX4090-GT/LYNX-MUSIC-OWNERSHIP_17)
-- Live Demo: [LYNX Demo](https://ashlynx-rtx4090-gt.github.io/LYNX-MUSIC-OWNERSHIP_17/)
 
 <div align="center">
 
