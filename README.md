@@ -1,6 +1,13 @@
 <div align="center">
 
-  ![ayanokoji-kiyotaka](https://github.com/user-attachments/assets/6a4c5ae1-2cd2-4b86-a25e-9e0a8d2ccdc7)
+<img src="https://github.com/user-attachments/assets/6a4c5ae1-2cd2-4b86-a25e-9e0a8d2ccdc7" alt="Ayanokoji Kiyotaka" width="400" style="border-radius: 12px; margin-bottom: 20px;" />
+  
+<div align="center">
+
+# 🎧 LYNX-MUSIC-OWNERSHIP_17
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Secure,+Transparent,+Decentralized+Audio;Empowering+Creators+Globally;Verifiable+Blockchain+Technology" alt="Typing SVG" />
   
 <div align="center">
 
