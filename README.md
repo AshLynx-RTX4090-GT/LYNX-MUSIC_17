@@ -1,6 +1,7 @@
 <div align="center">
   
-![solo-leveling-solo-leveling-season-2](https://github.com/user-attachments/assets/1baed984-c1d3-4557-bfea-25e70c96a7bd)
+![solo-leveling-solo-leveling-season-2](https://github.com/user-attachments/assets/7edf9db7-89f2-4170-9025-24b1f979167a)
+
 
 <div align="center">
 
