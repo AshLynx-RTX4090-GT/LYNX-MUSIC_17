@@ -1,8 +1,9 @@
 <div align="center">
-  
-![solo-leveling-solo-leveling-season-2](https://github.com/user-attachments/assets/d25b92ac-0961-4c15-a013-6fbe3d80f71d)
 
-<div align="center">
+  
+
+<div align="center">![ayanokoji-kiyotaka](https://github.com/user-attachments/assets/0924a818-8367-4328-9664-9d70d60e9648)
+
 
 # 🎧 LYNX-MUSIC-OWNERSHIP_17
 
