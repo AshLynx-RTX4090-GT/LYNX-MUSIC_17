@@ -1,7 +1,8 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/6a4c5ae1-2cd2-4b86-a25e-9e0a8d2ccdc7" alt="Ayanokoji Kiyotaka" width="400" style="border-radius: 12px; margin-bottom: 20px;" />
-  
+
+![ayanokoji-kiyotaka](https://github.com/user-attachments/assets/e298b801-b4e8-4ce1-9613-4aa22d0fae8d)
+
 <div align="center">
 
 # 🎧 LYNX-MUSIC-OWNERSHIP_17
