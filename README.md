@@ -1,10 +1,9 @@
 <div align="center">
-
+![ayanokoji-kiyotaka](https://github.com/user-attachments/assets/01d764b7-22cd-4470-838d-a6adddbfb5bf)
 
 <div align="center">
-  
-<img src="https://github.com/user-attachments/assets/e23472b7-67d2-43b8-a9fc-51f1cf82f6fe" alt="ayanokoji-kiyotaka" width="400" style="border-radius: 12px; margin-bottom: 20px;" />
 
+  
 # 🎧 LYNX-MUSIC-OWNERSHIP_17
 
 <a href="https://git.io/typing-svg">
