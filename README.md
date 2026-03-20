@@ -61,7 +61,7 @@ This repository also emphasizes responsible collaboration and secure development
 - ✅ Music Analysis dashboard with KPI cards, activity charts, and session timer
 - ✅ Backend metadata CRUD routes for music records
 - ✅ Hardhat-based smart contract compile, test, and deploy scripts
-- ✅ Ownership governance via CODEOWNERS (AshLynx-RTX4090-GT, LegendarySumit)
+- ✅ Ownership governance via CODEOWNERS (AshLynx-RTX4090-GT)
 
 ---
 
@@ -111,7 +111,7 @@ LYNX-MUSIC-OWNERSHIP_17/
 
 ```bash
 # 1) Clone repository
-git clone https://github.com/LegendarySumit/LYNX-MUSIC-OWNERSHIP_17.git
+git clone https://github.com/AshLynx-RTX4090-GT/LYNX-MUSIC-OWNERSHIP_17.git
 cd LYNX-MUSIC-OWNERSHIP_17/lynx-music-dapp
 
 # 2) Install dependencies
