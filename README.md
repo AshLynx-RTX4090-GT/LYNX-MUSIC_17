@@ -1,6 +1,7 @@
 <div align="center">
   
-![ayanokoji-kiyotaka](https://github.com/user-attachments/assets/01d764b7-22cd-4470-838d-a6adddbfb5bf)
+![solo-leveling-solo-leveling-season-2](https://github.com/user-attachments/assets/798f6d54-b2f5-4698-90d8-b80a3509938d)
+
 
 <div align="center">
 
