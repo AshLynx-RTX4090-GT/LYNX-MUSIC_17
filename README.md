@@ -1,15 +1,7 @@
 <div align="center">
-
-
-![ayanokoji-kiyotaka](https://github.com/user-attachments/assets/e298b801-b4e8-4ce1-9613-4aa22d0fae8d)
-
-<div align="center">
-
-# 🎧 LYNX-MUSIC-OWNERSHIP_17
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Secure,+Transparent,+Decentralized+Audio;Empowering+Creators+Globally;Verifiable+Blockchain+Technology" alt="Typing SVG" />
   
+![ayanokoji-kiyotaka](https://github.com/user-attachments/assets/0e9543f0-27a1-49cf-a05f-219aeb1c8fe6)
+
 <div align="center">
 
 # 🎧 LYNX-MUSIC-OWNERSHIP_17
@@ -259,6 +251,7 @@ MIT
 
 - GitHub: [@AshLynx-RTX4090-GT](https://github.com/AshLynx-RTX4090-GT)
 - Project: [LYNX-MUSIC-OWNERSHIP_17](https://github.com/AshLynx-RTX4090-GT/LYNX-MUSIC-OWNERSHIP_17)
+- Live Demo: [LYNX Demo](https://ashlynx-rtx4090-gt.github.io/LYNX-MUSIC-OWNERSHIP_17/)
 
 <div align="center">
 
