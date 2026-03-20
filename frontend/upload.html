@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Music - LYNX Music</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">🎵 LYNX Music</div>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="upload.html">Upload Music</a>
+            <button id="connect-wallet-btn" class="wallet-btn">Connect Wallet</button>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Alert Container -->
+        <div id="alert-container"></div>
+
+        <!-- Page Title -->
+        <h1 style="text-align: center; color: var(--accent-color); margin: 2rem 0;">Mint Your Music as NFT</h1>
+
+        <!-- Upload Form -->
+        <section style="max-width: 600px; margin: 2rem auto;">
+            <div class="card" style="padding: 2.5rem;">
+                <!-- Wallet Connection Alert -->
+                <div style="background-color: rgba(255, 107, 107, 0.1); border: 1px solid var(--secondary-color); padding: 1rem; border-radius: 5px; margin-bottom: 2rem;">
+                    <p style="margin: 0;">
+                        <strong>First Steps:</strong> Connect your MetaMask wallet above to get started with minting your music NFT.
+                    </p>
+                </div>
+
+                <form id="music-upload-form">
+                    <!-- Music Title -->
+                    <div class="form-group">
+                        <label for="musicTitle">Music Title *</label>
+                        <input 
+                            type="text" 
+                            id="musicTitle" 
+                            name="musicTitle" 
+                            placeholder="Enter the title of your music" 
+                            required
+                        >
+                    </div>
+
+                    <!-- Artist Name -->
+                    <div class="form-group">
+                        <label for="musicArtist">Artist Name *</label>
+                        <input 
+                            type="text" 
+                            id="musicArtist" 
+                            name="musicArtist" 
+                            placeholder="Your name or artist alias" 
+                            required
+                        >
+                    </div>
+
+                    <!-- Music Description -->
+                    <div class="form-group">
+                        <label for="musicDescription">Description</label>
+                        <textarea 
+                            id="musicDescription" 
+                            name="musicDescription" 
+                            placeholder="Tell us about your music (genre, mood, etc.)"
+                        ></textarea>
+                    </div>
+
+                    <!-- Genre Selection -->
+                    <div class="form-group">
+                        <label for="musicGenre">Genre</label>
+                        <select id="musicGenre" name="musicGenre">
+                            <option value="">Select a genre</option>
+                            <option value="electronic">Electronic</option>
+                            <option value="hip-hop">Hip Hop</option>
+                            <option value="pop">Pop</option>
+                            <option value="rock">Rock</option>
+                            <option value="classical">Classical</option>
+                            <option value="jazz">Jazz</option>
+                            <option value="ambient">Ambient</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <!-- Royalty Percentage -->
+                    <div class="form-group">
+                        <label for="royaltyPercentage">Royalty Percentage (0-100)</label>
+                        <input 
+                            type="number" 
+                            id="royaltyPercentage" 
+                            name="royaltyPercentage" 
+                            min="0" 
+                            max="100" 
+                            value="10" 
+                            placeholder="Enter royalty percentage"
+                        >
+                        <small style="color: #aaa;">Percentage of earnings from future sales</small>
+                    </div>
+
+                    <!-- Music File Upload -->
+                    <div class="form-group" style="display: none;">
+                        <label for="musicFile">Music File (Optional)</label>
+                        <input 
+                            type="file" 
+                            id="musicFile" 
+                            name="musicFile" 
+                            accept="audio/*"
+                        >
+                        <small style="color: #aaa;">Upload your music file (will be stored on IPFS)</small>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn-primary" style="width: 100%; padding: 1rem; font-size: 1.1rem;">
+                        🚀 Mint Music NFT
+                    </button>
+                </form>
+
+                <!-- Info Box -->
+                <div style="background-color: rgba(255, 215, 0, 0.1); border: 1px solid var(--accent-color); padding: 1.5rem; border-radius: 5px; margin-top: 2rem;">
+                    <h4 style="color: var(--accent-color); margin-top: 0;">What happens when I mint?</h4>
+                    <ul style="margin: 0; padding-left: 1.5rem;">
+                        <li>Your music metadata is stored on IPFS</li>
+                        <li>An NFT is created on the Ethereum blockchain</li>
+                        <li>You become the owner with full rights</li>
+                        <li>You can set and earn royalties on future sales</li>
+                        <li>Your music is permanently recorded on the blockchain</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gas Fee Info -->
+        <section style="max-width: 600px; margin: 2rem auto;">
+            <div class="card" style="background-color: var(--bg-light);">
+                <h3>Sepolia Testnet Info</h3>
+                <p>This dApp uses the <strong>Sepolia Testnet</strong> which is free to use for testing.</p>
+                <p>You can get free test ETH from faucets:</p>
+                <ul>
+                    <li><a href="https://sepoliafaucet.com" target="_blank" style="color: var(--secondary-color);">Sepolia Faucet</a></li>
+                    <li><a href="https://www.infura.io/faucet/sepolia" target="_blank" style="color: var(--secondary-color);">Infura Faucet</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 LYNX Music. All rights reserved.</p>
+        <p>Built on Ethereum Sepolia Testnet</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.ethers.org/v6/ethers.umd.min.js"></script>
+    <script src="js/abi.js"></script>
+    <script src="js/metamask.js"></script>
+    <script src="js/contract.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

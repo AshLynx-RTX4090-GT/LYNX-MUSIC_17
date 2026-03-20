@@ -1,0 +1,27 @@
+{
+  "name": "lynx-music-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for LYNX Music Ownership dApp",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server",
+    "dev": "http-server -p 8000",
+    "build": "echo 'Build step'"
+  },
+  "keywords": [
+    "blockchain",
+    "ethereum",
+    "web3",
+    "nft",
+    "music"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.7.1",
+    "web3": "^4.0.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
